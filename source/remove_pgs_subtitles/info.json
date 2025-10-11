@@ -1,0 +1,14 @@
+{
+    "author": "aviast",
+    "compatibility": [2],
+    "description": "Removes PGS (hdmv_pgs_subtitle) subtitle streams from media files by remuxing them without those streams.",
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Subtitles-Black.svg/300px-Subtitles-Black.svg.png",
+    "id": "remove_hdmv_pgs_subtitle_streams",
+    "name": "Remove PGS Subtitle Streams",
+    "platform": ["all"],
+    "priorities": {
+        "on_worker_process": 2
+    },
+    "tags": "subtitle,pgs,ffmpeg,remux",
+    "version": "0.1.0"
+}
